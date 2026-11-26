@@ -1,4 +1,4 @@
-# 图像分类：HSV 直方图与 SIFT-BoW 特征对比
+# Image-Classification: HSV 直方图与 SIFT-BoW 特征对比
 
 本项目在 Food-101 六类子集与 Imagenette 两个数据集上，系统比较两种手工特征（HSV 颜色直方图、SIFT + 词袋模型）与两种分类器（kNN、线性 SVM）的组合效果，共 8 组配置。实验全程在 CPU 上完成，不依赖 GPU。
 
