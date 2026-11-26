@@ -1,0 +1,18 @@
+{
+  "accuracy": 0.3812038014783527,
+  "macro_f1": 0.36212666979756886,
+  "sample_count": 1894,
+  "dataset": "imagenette",
+  "feature": "hsv",
+  "classifier": "svm",
+  "parameter": 10,
+  "stage": "validate",
+  "profile": "full",
+  "run_id": "3d87e7f9da49",
+  "feature_dim": 512,
+  "train_count": 7575,
+  "fit_seconds": 5.359642900002655,
+  "predict_seconds": 0.00375139998504892,
+  "train_feature_wall_seconds": 93.8977167000121,
+  "eval_feature_wall_seconds": 27.240901199984364
+}

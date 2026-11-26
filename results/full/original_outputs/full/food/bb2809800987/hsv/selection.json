@@ -1,0 +1,9 @@
+{
+  "selected": {
+    "knn": 5,
+    "svm": 10
+  },
+  "criterion": "validation accuracy",
+  "tie_break": "smallest candidate value",
+  "identity": "bb280980098799aa7a285f18c0929336bdc90ba7ee3d2af8c29812d3a8b9d987"
+}

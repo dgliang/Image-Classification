@@ -1,0 +1,51 @@
+{
+  "sushi": {
+    "precision": 0.2850678733031674,
+    "recall": 0.42,
+    "f1-score": 0.33962264150943394,
+    "support": 150.0
+  },
+  "tacos": {
+    "precision": 0.2534722222222222,
+    "recall": 0.4866666666666667,
+    "f1-score": 0.3333333333333333,
+    "support": 150.0
+  },
+  "takoyaki": {
+    "precision": 0.2,
+    "recall": 0.26,
+    "f1-score": 0.22608695652173913,
+    "support": 150.0
+  },
+  "tiramisu": {
+    "precision": 0.38181818181818183,
+    "recall": 0.14,
+    "f1-score": 0.2048780487804878,
+    "support": 150.0
+  },
+  "tuna_tartare": {
+    "precision": 0.36,
+    "recall": 0.12,
+    "f1-score": 0.18,
+    "support": 150.0
+  },
+  "waffles": {
+    "precision": 0.2967032967032967,
+    "recall": 0.18,
+    "f1-score": 0.22406639004149378,
+    "support": 150.0
+  },
+  "accuracy": 0.2677777777777778,
+  "macro avg": {
+    "precision": 0.2961769290078114,
+    "recall": 0.2677777777777778,
+    "f1-score": 0.2513312283644147,
+    "support": 900.0
+  },
+  "weighted avg": {
+    "precision": 0.29617692900781134,
+    "recall": 0.2677777777777778,
+    "f1-score": 0.2513312283644146,
+    "support": 900.0
+  }
+}

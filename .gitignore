@@ -1,0 +1,10 @@
+.venv/
+data/*
+!data/PJ2--food_101_dataset.tgz
+!data/PJ2--imagenette2-320.tgz
+cache/
+outputs/
+__pycache__/
+*.pyc
+*.log
+.vscode/

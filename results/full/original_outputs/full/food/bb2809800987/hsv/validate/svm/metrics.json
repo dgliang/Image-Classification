@@ -1,0 +1,18 @@
+{
+  "accuracy": 0.3388888888888889,
+  "macro_f1": 0.3294866165549877,
+  "sample_count": 900,
+  "dataset": "food",
+  "feature": "hsv",
+  "classifier": "svm",
+  "parameter": 10,
+  "stage": "validate",
+  "profile": "full",
+  "run_id": "bb2809800987",
+  "feature_dim": 512,
+  "train_count": 3600,
+  "fit_seconds": 0.7849846000026446,
+  "predict_seconds": 0.0023012000019662082,
+  "train_feature_wall_seconds": 24.106709799991222,
+  "eval_feature_wall_seconds": 6.419708000001265
+}

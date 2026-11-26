@@ -1,0 +1,18 @@
+{
+  "accuracy": 0.27466666666666667,
+  "macro_f1": 0.25590707124616346,
+  "sample_count": 1500,
+  "dataset": "food",
+  "feature": "hsv",
+  "classifier": "knn",
+  "parameter": 5,
+  "stage": "final",
+  "profile": "full",
+  "run_id": "bb2809800987",
+  "feature_dim": 512,
+  "train_count": 4500,
+  "fit_seconds": 0.002727899991441518,
+  "predict_seconds": 0.12434909999137744,
+  "train_feature_wall_seconds": 66.42000149999512,
+  "eval_feature_wall_seconds": 9.7874896999856
+}

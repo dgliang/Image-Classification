@@ -1,0 +1,40 @@
+{
+  "dataset": "imagenette",
+  "config": {
+    "profile": "full",
+    "seed": 42,
+    "val_fraction": 0.2,
+    "max_side": 320,
+    "bins": [
+      8,
+      8,
+      8
+    ],
+    "max_keypoints": 500,
+    "knn_k": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "svm_c": [
+      0.1,
+      1,
+      10
+    ],
+    "threads": 4,
+    "limit_per_class": 0,
+    "vocab_size": 256,
+    "descriptor_budget": 100000
+  },
+  "manifest_hash": "1eb640655632b28bfd81ea09caa486fe331e29bb0bbbf32fbc808e8171d8617e",
+  "source_hash": "859f73c2a4bf3f15fb15ba89d1cdd7c390345b544901ee1714f2c3a714d4b691",
+  "versions": {
+    "numpy": "2.2.6",
+    "opencv-python-headless": "4.11.0.86",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.17.1",
+    "joblib": "1.4.2",
+    "matplotlib": "3.10.1"
+  }
+}

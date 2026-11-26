@@ -1,0 +1,18 @@
+{
+  "accuracy": 0.3233333333333333,
+  "macro_f1": 0.31369102719706016,
+  "sample_count": 900,
+  "dataset": "food",
+  "feature": "bow",
+  "classifier": "knn",
+  "parameter": 7,
+  "stage": "validate",
+  "profile": "full",
+  "run_id": "bb2809800987",
+  "feature_dim": 256,
+  "train_count": 3600,
+  "fit_seconds": 0.001692800025921315,
+  "predict_seconds": 0.020141800021519884,
+  "train_feature_wall_seconds": 57.82495710000512,
+  "eval_feature_wall_seconds": 59.82983840000816
+}

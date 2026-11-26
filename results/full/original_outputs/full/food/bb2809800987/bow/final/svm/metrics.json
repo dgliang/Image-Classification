@@ -1,0 +1,18 @@
+{
+  "accuracy": 0.542,
+  "macro_f1": 0.5406881295461511,
+  "sample_count": 1500,
+  "dataset": "food",
+  "feature": "bow",
+  "classifier": "svm",
+  "parameter": 10,
+  "stage": "final",
+  "profile": "full",
+  "run_id": "bb2809800987",
+  "feature_dim": 256,
+  "train_count": 4500,
+  "fit_seconds": 0.5667089000053238,
+  "predict_seconds": 0.0017618999991100281,
+  "train_feature_wall_seconds": 14.025553399987984,
+  "eval_feature_wall_seconds": 101.17793599999277
+}

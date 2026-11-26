@@ -1,0 +1,75 @@
+{
+  "tench": {
+    "precision": 0.29411764705882354,
+    "recall": 0.5699481865284974,
+    "f1-score": 0.3880070546737213,
+    "support": 193.0
+  },
+  "English springer": {
+    "precision": 0.42,
+    "recall": 0.4397905759162304,
+    "f1-score": 0.4296675191815857,
+    "support": 191.0
+  },
+  "cassette player": {
+    "precision": 0.5555555555555556,
+    "recall": 0.25125628140703515,
+    "f1-score": 0.3460207612456747,
+    "support": 199.0
+  },
+  "chain saw": {
+    "precision": 0.2,
+    "recall": 0.2558139534883721,
+    "f1-score": 0.22448979591836735,
+    "support": 172.0
+  },
+  "church": {
+    "precision": 0.21323529411764705,
+    "recall": 0.15425531914893617,
+    "f1-score": 0.17901234567901234,
+    "support": 188.0
+  },
+  "French horn": {
+    "precision": 0.4745762711864407,
+    "recall": 0.4397905759162304,
+    "f1-score": 0.45652173913043476,
+    "support": 191.0
+  },
+  "garbage truck": {
+    "precision": 0.25857519788918204,
+    "recall": 0.5104166666666666,
+    "f1-score": 0.3432574430823117,
+    "support": 192.0
+  },
+  "gas pump": {
+    "precision": 0.3785310734463277,
+    "recall": 0.3602150537634409,
+    "f1-score": 0.3691460055096419,
+    "support": 186.0
+  },
+  "golf ball": {
+    "precision": 0.85,
+    "recall": 0.4473684210526316,
+    "f1-score": 0.5862068965517241,
+    "support": 190.0
+  },
+  "parachute": {
+    "precision": 0.8292682926829268,
+    "recall": 0.17708333333333334,
+    "f1-score": 0.2918454935622318,
+    "support": 192.0
+  },
+  "accuracy": 0.3616684266103485,
+  "macro avg": {
+    "precision": 0.44738593319369035,
+    "recall": 0.3605938367221374,
+    "f1-score": 0.3614175054534706,
+    "support": 1894.0
+  },
+  "weighted avg": {
+    "precision": 0.4506046960821004,
+    "recall": 0.3616684266103485,
+    "f1-score": 0.36285767606573405,
+    "support": 1894.0
+  }
+}

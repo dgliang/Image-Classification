@@ -1,0 +1,18 @@
+{
+  "accuracy": 0.5301910828025478,
+  "macro_f1": 0.5158818151595954,
+  "sample_count": 3925,
+  "dataset": "imagenette",
+  "feature": "bow",
+  "classifier": "svm",
+  "parameter": 10,
+  "stage": "final",
+  "profile": "full",
+  "run_id": "3d87e7f9da49",
+  "feature_dim": 256,
+  "train_count": 9469,
+  "fit_seconds": 3.847309500008123,
+  "predict_seconds": 0.011870899994391948,
+  "train_feature_wall_seconds": 44.16768189999857,
+  "eval_feature_wall_seconds": 341.317383400019
+}

@@ -1,0 +1,15 @@
+{
+  "python": "3.11.4 (tags/v3.11.4:d2340ef, Jun  7 2023, 05:45:37) [MSC v.1934 64 bit (AMD64)]",
+  "executable": "D:\\VScode-workspace\\mlpj\\PJ2\\Image-Classification\\.venv\\Scripts\\python.exe",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "versions": {
+    "numpy": "2.2.6",
+    "opencv-python-headless": "4.11.0.86",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.17.1",
+    "joblib": "1.4.2",
+    "matplotlib": "3.10.1"
+  },
+  "utc": "2026-11-26T07:06:04.284183+00:00"
+}

@@ -1,0 +1,21 @@
+用图像的全局特征和局部特征做基于内容的图像分类：
+
+用图像的颜色特征（全局特征）来做分类。
+用图像的局部特征来做分类。
+（截止期：2 Dec., 2026）；3 Dec., 2026课上同学分别汇报。
+ 
+
+截止期前请把ppt或word文件上传elearning，文件命名方式，Project2-学号-姓名-组号.ppt 或 Project2-学号-姓名-组号.docx。
+
+实验图像使用Food-101 和 imagenette 数据集，数据集可在elearning下载或者在链接下载。
+
+Food-101：分类的类别有6个，分别为：sushi, tacos, takoyaki, tiramisu, tuna_tartare, waffles. 每个类别有 1000 张图片，按照Food-101给出的数据集划分：训练/测试=750/250。下载链接见链接[3]。
+
+Imagenette：是 ImageNet 的 10 类子集，包括tench, English springer, cassette player, chain saw, church, French horn, garbage truck, gas pump, golf ball, parachute。使用320px分辨率版本，按照Imagenette给出的数据集划分：训练/测试=7/3。下载链接见链接[7]。
+
+提取图像的至少一种全局特征和局部特征，分别使用提取好的全局特征和局部特征得到分类结果，并比较分类结果。
+
+编程语言不限。如果用已有的函数，需要讲清楚函数的原理。
+
+PJ说明文件及图像压缩文件包，见文件目录。
+

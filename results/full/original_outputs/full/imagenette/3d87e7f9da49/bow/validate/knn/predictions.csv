@@ -1,0 +1,1895 @@
+﻿image_id,y_true,y_pred,true_name,predicted_name,correct
+imagenette2-320/train/n01440764/ILSVRC2012_val_00002138.JPEG,0,3,tench,chain saw,0
+imagenette2-320/train/n01440764/ILSVRC2012_val_00007197.JPEG,0,5,tench,French horn,0
+imagenette2-320/train/n01440764/ILSVRC2012_val_00016018.JPEG,0,5,tench,French horn,0
+imagenette2-320/train/n01440764/ILSVRC2012_val_00017699.JPEG,0,7,tench,gas pump,0
+imagenette2-320/train/n01440764/ILSVRC2012_val_00025129.JPEG,0,1,tench,English springer,0
+imagenette2-320/train/n01440764/ILSVRC2012_val_00025527.JPEG,0,3,tench,chain saw,0
+imagenette2-320/train/n01440764/ILSVRC2012_val_00034654.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/ILSVRC2012_val_00039905.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/ILSVRC2012_val_00040833.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/ILSVRC2012_val_00041939.JPEG,0,1,tench,English springer,0
+imagenette2-320/train/n01440764/n01440764_10026.JPEG,0,6,tench,garbage truck,0
+imagenette2-320/train/n01440764/n01440764_1009.JPEG,0,3,tench,chain saw,0
+imagenette2-320/train/n01440764/n01440764_10183.JPEG,0,7,tench,gas pump,0
+imagenette2-320/train/n01440764/n01440764_10293.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_10323.JPEG,0,1,tench,English springer,0
+imagenette2-320/train/n01440764/n01440764_10373.JPEG,0,5,tench,French horn,0
+imagenette2-320/train/n01440764/n01440764_10514.JPEG,0,1,tench,English springer,0
+imagenette2-320/train/n01440764/n01440764_10619.JPEG,0,1,tench,English springer,0
+imagenette2-320/train/n01440764/n01440764_107.JPEG,0,3,tench,chain saw,0
+imagenette2-320/train/n01440764/n01440764_10726.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_10756.JPEG,0,3,tench,chain saw,0
+imagenette2-320/train/n01440764/n01440764_10845.JPEG,0,1,tench,English springer,0
+imagenette2-320/train/n01440764/n01440764_10969.JPEG,0,1,tench,English springer,0
+imagenette2-320/train/n01440764/n01440764_10979.JPEG,0,1,tench,English springer,0
+imagenette2-320/train/n01440764/n01440764_11044.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_11085.JPEG,0,3,tench,chain saw,0
+imagenette2-320/train/n01440764/n01440764_1113.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_11486.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_11566.JPEG,0,1,tench,English springer,0
+imagenette2-320/train/n01440764/n01440764_11588.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_11626.JPEG,0,4,tench,church,0
+imagenette2-320/train/n01440764/n01440764_11667.JPEG,0,3,tench,chain saw,0
+imagenette2-320/train/n01440764/n01440764_11897.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_11974.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_11987.JPEG,0,1,tench,English springer,0
+imagenette2-320/train/n01440764/n01440764_12023.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_12129.JPEG,0,3,tench,chain saw,0
+imagenette2-320/train/n01440764/n01440764_12204.JPEG,0,8,tench,golf ball,0
+imagenette2-320/train/n01440764/n01440764_12433.JPEG,0,1,tench,English springer,0
+imagenette2-320/train/n01440764/n01440764_1244.JPEG,0,6,tench,garbage truck,0
+imagenette2-320/train/n01440764/n01440764_1245.JPEG,0,3,tench,chain saw,0
+imagenette2-320/train/n01440764/n01440764_12573.JPEG,0,1,tench,English springer,0
+imagenette2-320/train/n01440764/n01440764_12586.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_12635.JPEG,0,6,tench,garbage truck,0
+imagenette2-320/train/n01440764/n01440764_12659.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_12889.JPEG,0,4,tench,church,0
+imagenette2-320/train/n01440764/n01440764_12917.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_12925.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_13208.JPEG,0,6,tench,garbage truck,0
+imagenette2-320/train/n01440764/n01440764_13368.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_1337.JPEG,0,5,tench,French horn,0
+imagenette2-320/train/n01440764/n01440764_13375.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_13397.JPEG,0,1,tench,English springer,0
+imagenette2-320/train/n01440764/n01440764_13575.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_13625.JPEG,0,6,tench,garbage truck,0
+imagenette2-320/train/n01440764/n01440764_13895.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_13905.JPEG,0,6,tench,garbage truck,0
+imagenette2-320/train/n01440764/n01440764_13956.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_13978.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_14233.JPEG,0,6,tench,garbage truck,0
+imagenette2-320/train/n01440764/n01440764_14405.JPEG,0,2,tench,cassette player,0
+imagenette2-320/train/n01440764/n01440764_14639.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_148.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_14885.JPEG,0,1,tench,English springer,0
+imagenette2-320/train/n01440764/n01440764_1608.JPEG,0,3,tench,chain saw,0
+imagenette2-320/train/n01440764/n01440764_16957.JPEG,0,3,tench,chain saw,0
+imagenette2-320/train/n01440764/n01440764_1703.JPEG,0,6,tench,garbage truck,0
+imagenette2-320/train/n01440764/n01440764_1735.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_17514.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_19219.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_19938.JPEG,0,4,tench,church,0
+imagenette2-320/train/n01440764/n01440764_20316.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_2043.JPEG,0,5,tench,French horn,0
+imagenette2-320/train/n01440764/n01440764_2098.JPEG,0,2,tench,cassette player,0
+imagenette2-320/train/n01440764/n01440764_21043.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_2117.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_2144.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_2159.JPEG,0,5,tench,French horn,0
+imagenette2-320/train/n01440764/n01440764_2196.JPEG,0,1,tench,English springer,0
+imagenette2-320/train/n01440764/n01440764_2255.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_22948.JPEG,0,4,tench,church,0
+imagenette2-320/train/n01440764/n01440764_23493.JPEG,0,7,tench,gas pump,0
+imagenette2-320/train/n01440764/n01440764_237.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_2465.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_2574.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_26948.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_2699.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_2729.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_27339.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_27713.JPEG,0,3,tench,chain saw,0
+imagenette2-320/train/n01440764/n01440764_27895.JPEG,0,3,tench,chain saw,0
+imagenette2-320/train/n01440764/n01440764_28275.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_2853.JPEG,0,6,tench,garbage truck,0
+imagenette2-320/train/n01440764/n01440764_2874.JPEG,0,1,tench,English springer,0
+imagenette2-320/train/n01440764/n01440764_29057.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_2919.JPEG,0,6,tench,garbage truck,0
+imagenette2-320/train/n01440764/n01440764_29788.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_3039.JPEG,0,3,tench,chain saw,0
+imagenette2-320/train/n01440764/n01440764_30835.JPEG,0,1,tench,English springer,0
+imagenette2-320/train/n01440764/n01440764_30897.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_31283.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_3146.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_31518.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_31715.JPEG,0,1,tench,English springer,0
+imagenette2-320/train/n01440764/n01440764_31953.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_3273.JPEG,0,6,tench,garbage truck,0
+imagenette2-320/train/n01440764/n01440764_3308.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_3566.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_3713.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_3817.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_3858.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_3966.JPEG,0,1,tench,English springer,0
+imagenette2-320/train/n01440764/n01440764_3969.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_3997.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_4003.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_4005.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_4058.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_4074.JPEG,0,1,tench,English springer,0
+imagenette2-320/train/n01440764/n01440764_4377.JPEG,0,8,tench,golf ball,0
+imagenette2-320/train/n01440764/n01440764_438.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_4409.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_4616.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_485.JPEG,0,3,tench,chain saw,0
+imagenette2-320/train/n01440764/n01440764_505.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_5068.JPEG,0,3,tench,chain saw,0
+imagenette2-320/train/n01440764/n01440764_5456.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_5535.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_5549.JPEG,0,6,tench,garbage truck,0
+imagenette2-320/train/n01440764/n01440764_5638.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_5709.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_575.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_5969.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_6157.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_6163.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_6206.JPEG,0,3,tench,chain saw,0
+imagenette2-320/train/n01440764/n01440764_6268.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_6388.JPEG,0,5,tench,French horn,0
+imagenette2-320/train/n01440764/n01440764_6395.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_6399.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_6425.JPEG,0,5,tench,French horn,0
+imagenette2-320/train/n01440764/n01440764_6443.JPEG,0,4,tench,church,0
+imagenette2-320/train/n01440764/n01440764_6706.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_677.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_6786.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_6816.JPEG,0,6,tench,garbage truck,0
+imagenette2-320/train/n01440764/n01440764_6843.JPEG,0,3,tench,chain saw,0
+imagenette2-320/train/n01440764/n01440764_6887.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_6936.JPEG,0,1,tench,English springer,0
+imagenette2-320/train/n01440764/n01440764_6964.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_7016.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_7153.JPEG,0,6,tench,garbage truck,0
+imagenette2-320/train/n01440764/n01440764_7154.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_7326.JPEG,0,3,tench,chain saw,0
+imagenette2-320/train/n01440764/n01440764_739.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_7424.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_7425.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_7428.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_7457.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_7499.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_7514.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_7558.JPEG,0,8,tench,golf ball,0
+imagenette2-320/train/n01440764/n01440764_7637.JPEG,0,2,tench,cassette player,0
+imagenette2-320/train/n01440764/n01440764_7746.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_7778.JPEG,0,1,tench,English springer,0
+imagenette2-320/train/n01440764/n01440764_7877.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_7889.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_7946.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_7985.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_7988.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_8013.JPEG,0,3,tench,chain saw,0
+imagenette2-320/train/n01440764/n01440764_8063.JPEG,0,3,tench,chain saw,0
+imagenette2-320/train/n01440764/n01440764_8084.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_8246.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_8347.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_8364.JPEG,0,6,tench,garbage truck,0
+imagenette2-320/train/n01440764/n01440764_8394.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_8409.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_8466.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_8467.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_8504.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_8529.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_8589.JPEG,0,8,tench,golf ball,0
+imagenette2-320/train/n01440764/n01440764_8613.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_8689.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_8757.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_9217.JPEG,0,6,tench,garbage truck,0
+imagenette2-320/train/n01440764/n01440764_9374.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_9563.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_9747.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_9776.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_9788.JPEG,0,3,tench,chain saw,0
+imagenette2-320/train/n01440764/n01440764_9893.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n01440764/n01440764_993.JPEG,0,0,tench,tench,1
+imagenette2-320/train/n02102040/ILSVRC2012_val_00000665.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/ILSVRC2012_val_00004548.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/ILSVRC2012_val_00012689.JPEG,1,5,English springer,French horn,0
+imagenette2-320/train/n02102040/ILSVRC2012_val_00014125.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/ILSVRC2012_val_00015694.JPEG,1,6,English springer,garbage truck,0
+imagenette2-320/train/n02102040/ILSVRC2012_val_00016833.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/ILSVRC2012_val_00029518.JPEG,1,8,English springer,golf ball,0
+imagenette2-320/train/n02102040/ILSVRC2012_val_00038569.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/ILSVRC2012_val_00040876.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_1014.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_1027.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_1044.JPEG,1,6,English springer,garbage truck,0
+imagenette2-320/train/n02102040/n02102040_1058.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_1114.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_1145.JPEG,1,4,English springer,church,0
+imagenette2-320/train/n02102040/n02102040_1186.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_1187.JPEG,1,6,English springer,garbage truck,0
+imagenette2-320/train/n02102040/n02102040_1217.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_1227.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_1249.JPEG,1,6,English springer,garbage truck,0
+imagenette2-320/train/n02102040/n02102040_1259.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_1274.JPEG,1,6,English springer,garbage truck,0
+imagenette2-320/train/n02102040/n02102040_1287.JPEG,1,6,English springer,garbage truck,0
+imagenette2-320/train/n02102040/n02102040_1329.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_1343.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_1388.JPEG,1,6,English springer,garbage truck,0
+imagenette2-320/train/n02102040/n02102040_139.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_1408.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_1444.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_1457.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_1473.JPEG,1,3,English springer,chain saw,0
+imagenette2-320/train/n02102040/n02102040_1475.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_148.JPEG,1,3,English springer,chain saw,0
+imagenette2-320/train/n02102040/n02102040_1487.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_1579.JPEG,1,3,English springer,chain saw,0
+imagenette2-320/train/n02102040/n02102040_1595.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_1639.JPEG,1,6,English springer,garbage truck,0
+imagenette2-320/train/n02102040/n02102040_1675.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_1703.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_1705.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_173.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_187.JPEG,1,4,English springer,church,0
+imagenette2-320/train/n02102040/n02102040_189.JPEG,1,3,English springer,chain saw,0
+imagenette2-320/train/n02102040/n02102040_2013.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_2035.JPEG,1,3,English springer,chain saw,0
+imagenette2-320/train/n02102040/n02102040_2039.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_209.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_2129.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_213.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_2149.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_2213.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_2325.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_2377.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_2429.JPEG,1,5,English springer,French horn,0
+imagenette2-320/train/n02102040/n02102040_2495.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_2598.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_2674.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_2685.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_2693.JPEG,1,5,English springer,French horn,0
+imagenette2-320/train/n02102040/n02102040_2735.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_2737.JPEG,1,3,English springer,chain saw,0
+imagenette2-320/train/n02102040/n02102040_2768.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_2785.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_2929.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_2948.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_295.JPEG,1,4,English springer,church,0
+imagenette2-320/train/n02102040/n02102040_2958.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_2977.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_2983.JPEG,1,3,English springer,chain saw,0
+imagenette2-320/train/n02102040/n02102040_2988.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_3013.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_3077.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_3088.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_3115.JPEG,1,3,English springer,chain saw,0
+imagenette2-320/train/n02102040/n02102040_3159.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_3255.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_3263.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_328.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_338.JPEG,1,5,English springer,French horn,0
+imagenette2-320/train/n02102040/n02102040_3397.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_3437.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_35.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_3575.JPEG,1,3,English springer,chain saw,0
+imagenette2-320/train/n02102040/n02102040_358.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_3637.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_364.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_3649.JPEG,1,3,English springer,chain saw,0
+imagenette2-320/train/n02102040/n02102040_3759.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_3816.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_3889.JPEG,1,5,English springer,French horn,0
+imagenette2-320/train/n02102040/n02102040_3974.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_3978.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_3984.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_4074.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_4299.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_4335.JPEG,1,2,English springer,cassette player,0
+imagenette2-320/train/n02102040/n02102040_4395.JPEG,1,3,English springer,chain saw,0
+imagenette2-320/train/n02102040/n02102040_4434.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_4484.JPEG,1,4,English springer,church,0
+imagenette2-320/train/n02102040/n02102040_4545.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_4557.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_4633.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_4779.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_4824.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_4858.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_4879.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_5028.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_5033.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_5037.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_5096.JPEG,1,2,English springer,cassette player,0
+imagenette2-320/train/n02102040/n02102040_5125.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_516.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_5207.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_5214.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_524.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_5283.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_5345.JPEG,1,6,English springer,garbage truck,0
+imagenette2-320/train/n02102040/n02102040_538.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_539.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_5448.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_5488.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_5549.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_5568.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_5635.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_5658.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_566.JPEG,1,4,English springer,church,0
+imagenette2-320/train/n02102040/n02102040_567.JPEG,1,6,English springer,garbage truck,0
+imagenette2-320/train/n02102040/n02102040_569.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_573.JPEG,1,3,English springer,chain saw,0
+imagenette2-320/train/n02102040/n02102040_5778.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_584.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_5855.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_5885.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_5986.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_6009.JPEG,1,3,English springer,chain saw,0
+imagenette2-320/train/n02102040/n02102040_6068.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_607.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_6123.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_63.JPEG,1,3,English springer,chain saw,0
+imagenette2-320/train/n02102040/n02102040_6437.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_6439.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_6739.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_6786.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_7056.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_7067.JPEG,1,3,English springer,chain saw,0
+imagenette2-320/train/n02102040/n02102040_7099.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_715.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_716.JPEG,1,5,English springer,French horn,0
+imagenette2-320/train/n02102040/n02102040_7195.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_729.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_733.JPEG,1,3,English springer,chain saw,0
+imagenette2-320/train/n02102040/n02102040_7376.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_738.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_7426.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_7505.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_7555.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_7567.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_759.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_7596.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_76.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_7625.JPEG,1,6,English springer,garbage truck,0
+imagenette2-320/train/n02102040/n02102040_7626.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_7629.JPEG,1,4,English springer,church,0
+imagenette2-320/train/n02102040/n02102040_763.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_768.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_7728.JPEG,1,3,English springer,chain saw,0
+imagenette2-320/train/n02102040/n02102040_7744.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_7786.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_7836.JPEG,1,7,English springer,gas pump,0
+imagenette2-320/train/n02102040/n02102040_7898.JPEG,1,5,English springer,French horn,0
+imagenette2-320/train/n02102040/n02102040_7928.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_795.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_7983.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_8139.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_8208.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_8236.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_8258.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_8287.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_8298.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_8327.JPEG,1,9,English springer,parachute,0
+imagenette2-320/train/n02102040/n02102040_8373.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_8463.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_883.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_899.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_946.JPEG,1,6,English springer,garbage truck,0
+imagenette2-320/train/n02102040/n02102040_948.JPEG,1,3,English springer,chain saw,0
+imagenette2-320/train/n02102040/n02102040_95.JPEG,1,5,English springer,French horn,0
+imagenette2-320/train/n02102040/n02102040_973.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_984.JPEG,1,1,English springer,English springer,1
+imagenette2-320/train/n02102040/n02102040_986.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02102040/n02102040_987.JPEG,1,0,English springer,tench,0
+imagenette2-320/train/n02979186/ILSVRC2012_val_00000557.JPEG,2,5,cassette player,French horn,0
+imagenette2-320/train/n02979186/ILSVRC2012_val_00002034.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/ILSVRC2012_val_00009833.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/ILSVRC2012_val_00013735.JPEG,2,3,cassette player,chain saw,0
+imagenette2-320/train/n02979186/ILSVRC2012_val_00016648.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/ILSVRC2012_val_00017775.JPEG,2,5,cassette player,French horn,0
+imagenette2-320/train/n02979186/ILSVRC2012_val_00027673.JPEG,2,3,cassette player,chain saw,0
+imagenette2-320/train/n02979186/ILSVRC2012_val_00027735.JPEG,2,3,cassette player,chain saw,0
+imagenette2-320/train/n02979186/ILSVRC2012_val_00029663.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/ILSVRC2012_val_00037988.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/ILSVRC2012_val_00046953.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/ILSVRC2012_val_00049106.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_10186.JPEG,2,4,cassette player,church,0
+imagenette2-320/train/n02979186/n02979186_10313.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_10437.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_10537.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_10747.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_10755.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_1078.JPEG,2,5,cassette player,French horn,0
+imagenette2-320/train/n02979186/n02979186_10933.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_10956.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_11034.JPEG,2,5,cassette player,French horn,0
+imagenette2-320/train/n02979186/n02979186_1115.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_11265.JPEG,2,3,cassette player,chain saw,0
+imagenette2-320/train/n02979186/n02979186_11318.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_11447.JPEG,2,4,cassette player,church,0
+imagenette2-320/train/n02979186/n02979186_11524.JPEG,2,0,cassette player,tench,0
+imagenette2-320/train/n02979186/n02979186_11534.JPEG,2,4,cassette player,church,0
+imagenette2-320/train/n02979186/n02979186_11578.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_11833.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_11839.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_11865.JPEG,2,5,cassette player,French horn,0
+imagenette2-320/train/n02979186/n02979186_11915.JPEG,2,4,cassette player,church,0
+imagenette2-320/train/n02979186/n02979186_11926.JPEG,2,4,cassette player,church,0
+imagenette2-320/train/n02979186/n02979186_11953.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_11957.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_11967.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_1206.JPEG,2,4,cassette player,church,0
+imagenette2-320/train/n02979186/n02979186_12137.JPEG,2,5,cassette player,French horn,0
+imagenette2-320/train/n02979186/n02979186_12236.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_12237.JPEG,2,4,cassette player,church,0
+imagenette2-320/train/n02979186/n02979186_12319.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_12564.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_12839.JPEG,2,5,cassette player,French horn,0
+imagenette2-320/train/n02979186/n02979186_1288.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_13055.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_13086.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_13094.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_1314.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_13188.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_13346.JPEG,2,3,cassette player,chain saw,0
+imagenette2-320/train/n02979186/n02979186_13377.JPEG,2,3,cassette player,chain saw,0
+imagenette2-320/train/n02979186/n02979186_13469.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_13637.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_13873.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_14047.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_14237.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_1435.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_14464.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_14489.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_14524.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_1464.JPEG,2,0,cassette player,tench,0
+imagenette2-320/train/n02979186/n02979186_14644.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_14709.JPEG,2,4,cassette player,church,0
+imagenette2-320/train/n02979186/n02979186_14758.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_14773.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_14793.JPEG,2,3,cassette player,chain saw,0
+imagenette2-320/train/n02979186/n02979186_14857.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_14878.JPEG,2,1,cassette player,English springer,0
+imagenette2-320/train/n02979186/n02979186_14953.JPEG,2,4,cassette player,church,0
+imagenette2-320/train/n02979186/n02979186_14983.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_15019.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_15079.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_15169.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_15305.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_15323.JPEG,2,3,cassette player,chain saw,0
+imagenette2-320/train/n02979186/n02979186_15567.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_15639.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_1587.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_16193.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_1626.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_16417.JPEG,2,8,cassette player,golf ball,0
+imagenette2-320/train/n02979186/n02979186_1658.JPEG,2,5,cassette player,French horn,0
+imagenette2-320/train/n02979186/n02979186_16764.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_16835.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_17396.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_17413.JPEG,2,5,cassette player,French horn,0
+imagenette2-320/train/n02979186/n02979186_1816.JPEG,2,8,cassette player,golf ball,0
+imagenette2-320/train/n02979186/n02979186_18377.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_18456.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_18554.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_19634.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_1974.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_20038.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_20733.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_2083.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_20937.JPEG,2,1,cassette player,English springer,0
+imagenette2-320/train/n02979186/n02979186_2105.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_21086.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_21218.JPEG,2,3,cassette player,chain saw,0
+imagenette2-320/train/n02979186/n02979186_21219.JPEG,2,5,cassette player,French horn,0
+imagenette2-320/train/n02979186/n02979186_21256.JPEG,2,0,cassette player,tench,0
+imagenette2-320/train/n02979186/n02979186_21328.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_21438.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_21644.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_21714.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_21739.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_21847.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_21934.JPEG,2,1,cassette player,English springer,0
+imagenette2-320/train/n02979186/n02979186_22076.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_22439.JPEG,2,3,cassette player,chain saw,0
+imagenette2-320/train/n02979186/n02979186_23069.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_23078.JPEG,2,1,cassette player,English springer,0
+imagenette2-320/train/n02979186/n02979186_23188.JPEG,2,5,cassette player,French horn,0
+imagenette2-320/train/n02979186/n02979186_2385.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_24015.JPEG,2,3,cassette player,chain saw,0
+imagenette2-320/train/n02979186/n02979186_24434.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_24754.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_24829.JPEG,2,0,cassette player,tench,0
+imagenette2-320/train/n02979186/n02979186_25129.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_25159.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_25357.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_254.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_2548.JPEG,2,4,cassette player,church,0
+imagenette2-320/train/n02979186/n02979186_258.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_25969.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_2608.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_2625.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_2656.JPEG,2,4,cassette player,church,0
+imagenette2-320/train/n02979186/n02979186_26736.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_26879.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_26948.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_26997.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_2733.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_27494.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_2839.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_293.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_2965.JPEG,2,5,cassette player,French horn,0
+imagenette2-320/train/n02979186/n02979186_2993.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_3056.JPEG,2,5,cassette player,French horn,0
+imagenette2-320/train/n02979186/n02979186_3088.JPEG,2,4,cassette player,church,0
+imagenette2-320/train/n02979186/n02979186_3119.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_3175.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_3333.JPEG,2,8,cassette player,golf ball,0
+imagenette2-320/train/n02979186/n02979186_336.JPEG,2,0,cassette player,tench,0
+imagenette2-320/train/n02979186/n02979186_3529.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_3725.JPEG,2,4,cassette player,church,0
+imagenette2-320/train/n02979186/n02979186_3896.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_3924.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_3927.JPEG,2,3,cassette player,chain saw,0
+imagenette2-320/train/n02979186/n02979186_4046.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_409.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_4526.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_4613.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_4629.JPEG,2,4,cassette player,church,0
+imagenette2-320/train/n02979186/n02979186_495.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_5079.JPEG,2,3,cassette player,chain saw,0
+imagenette2-320/train/n02979186/n02979186_5266.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_5269.JPEG,2,0,cassette player,tench,0
+imagenette2-320/train/n02979186/n02979186_5433.JPEG,2,4,cassette player,church,0
+imagenette2-320/train/n02979186/n02979186_5495.JPEG,2,4,cassette player,church,0
+imagenette2-320/train/n02979186/n02979186_5497.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_553.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_569.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_577.JPEG,2,3,cassette player,chain saw,0
+imagenette2-320/train/n02979186/n02979186_5906.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_5935.JPEG,2,5,cassette player,French horn,0
+imagenette2-320/train/n02979186/n02979186_6023.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_6137.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_6218.JPEG,2,3,cassette player,chain saw,0
+imagenette2-320/train/n02979186/n02979186_6398.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_6558.JPEG,2,0,cassette player,tench,0
+imagenette2-320/train/n02979186/n02979186_6616.JPEG,2,3,cassette player,chain saw,0
+imagenette2-320/train/n02979186/n02979186_6636.JPEG,2,3,cassette player,chain saw,0
+imagenette2-320/train/n02979186/n02979186_7.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_7134.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_7176.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_7257.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_73.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_7354.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_7437.JPEG,2,3,cassette player,chain saw,0
+imagenette2-320/train/n02979186/n02979186_7443.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_7494.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_7585.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_7828.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_8254.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_8537.JPEG,2,1,cassette player,English springer,0
+imagenette2-320/train/n02979186/n02979186_8558.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_869.JPEG,2,7,cassette player,gas pump,0
+imagenette2-320/train/n02979186/n02979186_8736.JPEG,2,3,cassette player,chain saw,0
+imagenette2-320/train/n02979186/n02979186_8824.JPEG,2,0,cassette player,tench,0
+imagenette2-320/train/n02979186/n02979186_8917.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_8919.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_9288.JPEG,2,6,cassette player,garbage truck,0
+imagenette2-320/train/n02979186/n02979186_9449.JPEG,2,4,cassette player,church,0
+imagenette2-320/train/n02979186/n02979186_9567.JPEG,2,5,cassette player,French horn,0
+imagenette2-320/train/n02979186/n02979186_9587.JPEG,2,2,cassette player,cassette player,1
+imagenette2-320/train/n02979186/n02979186_9604.JPEG,2,0,cassette player,tench,0
+imagenette2-320/train/n02979186/n02979186_9646.JPEG,2,4,cassette player,church,0
+imagenette2-320/train/n03000684/ILSVRC2012_val_00000537.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/ILSVRC2012_val_00009206.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/ILSVRC2012_val_00026573.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/ILSVRC2012_val_00035266.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/ILSVRC2012_val_00044204.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_1015.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_10174.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_10249.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_1034.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_10624.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_10777.JPEG,3,7,chain saw,gas pump,0
+imagenette2-320/train/n03000684/n03000684_10875.JPEG,3,1,chain saw,English springer,0
+imagenette2-320/train/n03000684/n03000684_10978.JPEG,3,5,chain saw,French horn,0
+imagenette2-320/train/n03000684/n03000684_11028.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_11104.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_11348.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_11465.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_11497.JPEG,3,1,chain saw,English springer,0
+imagenette2-320/train/n03000684/n03000684_11584.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_12035.JPEG,3,4,chain saw,church,0
+imagenette2-320/train/n03000684/n03000684_12225.JPEG,3,2,chain saw,cassette player,0
+imagenette2-320/train/n03000684/n03000684_12284.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_12887.JPEG,3,4,chain saw,church,0
+imagenette2-320/train/n03000684/n03000684_13279.JPEG,3,7,chain saw,gas pump,0
+imagenette2-320/train/n03000684/n03000684_13356.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_13559.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_13599.JPEG,3,2,chain saw,cassette player,0
+imagenette2-320/train/n03000684/n03000684_13836.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_13849.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_14128.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_14146.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_14269.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_14354.JPEG,3,8,chain saw,golf ball,0
+imagenette2-320/train/n03000684/n03000684_14576.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_14583.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_14593.JPEG,3,4,chain saw,church,0
+imagenette2-320/train/n03000684/n03000684_14626.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_1476.JPEG,3,1,chain saw,English springer,0
+imagenette2-320/train/n03000684/n03000684_1483.JPEG,3,5,chain saw,French horn,0
+imagenette2-320/train/n03000684/n03000684_15014.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_15034.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_15273.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_15349.JPEG,3,1,chain saw,English springer,0
+imagenette2-320/train/n03000684/n03000684_15364.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_15366.JPEG,3,1,chain saw,English springer,0
+imagenette2-320/train/n03000684/n03000684_1559.JPEG,3,1,chain saw,English springer,0
+imagenette2-320/train/n03000684/n03000684_15763.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_15775.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_15874.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_16.JPEG,3,1,chain saw,English springer,0
+imagenette2-320/train/n03000684/n03000684_16018.JPEG,3,5,chain saw,French horn,0
+imagenette2-320/train/n03000684/n03000684_16063.JPEG,3,5,chain saw,French horn,0
+imagenette2-320/train/n03000684/n03000684_16066.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_16097.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_16134.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_16228.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_16374.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_1643.JPEG,3,4,chain saw,church,0
+imagenette2-320/train/n03000684/n03000684_16448.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_16608.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_16728.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_17335.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_17585.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_17896.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_18313.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_18367.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_1859.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_18783.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_18788.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_1883.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_18963.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_1897.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_19025.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_19198.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_19248.JPEG,3,1,chain saw,English springer,0
+imagenette2-320/train/n03000684/n03000684_19434.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_1964.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_20716.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_2144.JPEG,3,4,chain saw,church,0
+imagenette2-320/train/n03000684/n03000684_2203.JPEG,3,5,chain saw,French horn,0
+imagenette2-320/train/n03000684/n03000684_22133.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_2233.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_22586.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_2265.JPEG,3,5,chain saw,French horn,0
+imagenette2-320/train/n03000684/n03000684_229.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_2297.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_24278.JPEG,3,1,chain saw,English springer,0
+imagenette2-320/train/n03000684/n03000684_2474.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_24885.JPEG,3,9,chain saw,parachute,0
+imagenette2-320/train/n03000684/n03000684_2516.JPEG,3,7,chain saw,gas pump,0
+imagenette2-320/train/n03000684/n03000684_25284.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_25406.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_26865.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_26889.JPEG,3,4,chain saw,church,0
+imagenette2-320/train/n03000684/n03000684_27164.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_27776.JPEG,3,4,chain saw,church,0
+imagenette2-320/train/n03000684/n03000684_2813.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_28363.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_28655.JPEG,3,5,chain saw,French horn,0
+imagenette2-320/train/n03000684/n03000684_28666.JPEG,3,1,chain saw,English springer,0
+imagenette2-320/train/n03000684/n03000684_28918.JPEG,3,5,chain saw,French horn,0
+imagenette2-320/train/n03000684/n03000684_29665.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_29697.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_3085.JPEG,3,4,chain saw,church,0
+imagenette2-320/train/n03000684/n03000684_31088.JPEG,3,5,chain saw,French horn,0
+imagenette2-320/train/n03000684/n03000684_31155.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_31483.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_3188.JPEG,3,1,chain saw,English springer,0
+imagenette2-320/train/n03000684/n03000684_31936.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_3216.JPEG,3,2,chain saw,cassette player,0
+imagenette2-320/train/n03000684/n03000684_32384.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_32889.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_33038.JPEG,3,4,chain saw,church,0
+imagenette2-320/train/n03000684/n03000684_3359.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_34054.JPEG,3,7,chain saw,gas pump,0
+imagenette2-320/train/n03000684/n03000684_3427.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_35145.JPEG,3,2,chain saw,cassette player,0
+imagenette2-320/train/n03000684/n03000684_35246.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_3556.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_35647.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_36283.JPEG,3,5,chain saw,French horn,0
+imagenette2-320/train/n03000684/n03000684_36473.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_398.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_4249.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_425.JPEG,3,9,chain saw,parachute,0
+imagenette2-320/train/n03000684/n03000684_4467.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_4509.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_4526.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_4575.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_4679.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_4717.JPEG,3,8,chain saw,golf ball,0
+imagenette2-320/train/n03000684/n03000684_4778.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_4883.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_507.JPEG,3,4,chain saw,church,0
+imagenette2-320/train/n03000684/n03000684_5176.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_5243.JPEG,3,4,chain saw,church,0
+imagenette2-320/train/n03000684/n03000684_5518.JPEG,3,5,chain saw,French horn,0
+imagenette2-320/train/n03000684/n03000684_5604.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_5784.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_5899.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_6046.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_644.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_649.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_6493.JPEG,3,4,chain saw,church,0
+imagenette2-320/train/n03000684/n03000684_6728.JPEG,3,7,chain saw,gas pump,0
+imagenette2-320/train/n03000684/n03000684_6857.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_6923.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_7014.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_7118.JPEG,3,7,chain saw,gas pump,0
+imagenette2-320/train/n03000684/n03000684_7179.JPEG,3,7,chain saw,gas pump,0
+imagenette2-320/train/n03000684/n03000684_7313.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_7597.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_7636.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_7664.JPEG,3,1,chain saw,English springer,0
+imagenette2-320/train/n03000684/n03000684_7699.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_7798.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_7853.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_7876.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_7905.JPEG,3,1,chain saw,English springer,0
+imagenette2-320/train/n03000684/n03000684_8006.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_807.JPEG,3,7,chain saw,gas pump,0
+imagenette2-320/train/n03000684/n03000684_8345.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_8553.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_866.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_876.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_9013.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_9029.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_9139.JPEG,3,3,chain saw,chain saw,1
+imagenette2-320/train/n03000684/n03000684_9189.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_9664.JPEG,3,0,chain saw,tench,0
+imagenette2-320/train/n03000684/n03000684_9969.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03000684/n03000684_999.JPEG,3,6,chain saw,garbage truck,0
+imagenette2-320/train/n03028079/ILSVRC2012_val_00005598.JPEG,4,1,church,English springer,0
+imagenette2-320/train/n03028079/ILSVRC2012_val_00008116.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/ILSVRC2012_val_00017198.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/ILSVRC2012_val_00024897.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/ILSVRC2012_val_00029728.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/ILSVRC2012_val_00039477.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/ILSVRC2012_val_00039506.JPEG,4,7,church,gas pump,0
+imagenette2-320/train/n03028079/n03028079_10014.JPEG,4,5,church,French horn,0
+imagenette2-320/train/n03028079/n03028079_102107.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_10303.JPEG,4,5,church,French horn,0
+imagenette2-320/train/n03028079/n03028079_10328.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_10376.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_10494.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_10579.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_10808.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_11115.JPEG,4,7,church,gas pump,0
+imagenette2-320/train/n03028079/n03028079_11244.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_11478.JPEG,4,1,church,English springer,0
+imagenette2-320/train/n03028079/n03028079_11565.JPEG,4,2,church,cassette player,0
+imagenette2-320/train/n03028079/n03028079_11886.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_120764.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_12133.JPEG,4,2,church,cassette player,0
+imagenette2-320/train/n03028079/n03028079_12205.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/n03028079_12389.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_1259.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_12799.JPEG,4,7,church,gas pump,0
+imagenette2-320/train/n03028079/n03028079_13573.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_13597.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/n03028079_13634.JPEG,4,2,church,cassette player,0
+imagenette2-320/train/n03028079/n03028079_13645.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_13715.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_14063.JPEG,4,9,church,parachute,0
+imagenette2-320/train/n03028079/n03028079_14263.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_14508.JPEG,4,2,church,cassette player,0
+imagenette2-320/train/n03028079/n03028079_14719.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_14923.JPEG,4,7,church,gas pump,0
+imagenette2-320/train/n03028079/n03028079_15098.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_15363.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/n03028079_15444.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_15546.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/n03028079_15618.JPEG,4,5,church,French horn,0
+imagenette2-320/train/n03028079/n03028079_15635.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_15739.JPEG,4,5,church,French horn,0
+imagenette2-320/train/n03028079/n03028079_1587.JPEG,4,5,church,French horn,0
+imagenette2-320/train/n03028079/n03028079_15909.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_16083.JPEG,4,2,church,cassette player,0
+imagenette2-320/train/n03028079/n03028079_16118.JPEG,4,7,church,gas pump,0
+imagenette2-320/train/n03028079/n03028079_16203.JPEG,4,2,church,cassette player,0
+imagenette2-320/train/n03028079/n03028079_16297.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_16488.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_1667.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_167.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_17263.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_17577.JPEG,4,7,church,gas pump,0
+imagenette2-320/train/n03028079/n03028079_17715.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_17754.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_19245.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_20069.JPEG,4,7,church,gas pump,0
+imagenette2-320/train/n03028079/n03028079_20114.JPEG,4,1,church,English springer,0
+imagenette2-320/train/n03028079/n03028079_20195.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_21713.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_21749.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_21763.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_22537.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_23914.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_23987.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_2408.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_24109.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_24587.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_24708.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_25425.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_25435.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_25516.JPEG,4,7,church,gas pump,0
+imagenette2-320/train/n03028079/n03028079_25619.JPEG,4,2,church,cassette player,0
+imagenette2-320/train/n03028079/n03028079_26219.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_26345.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/n03028079_26694.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_2678.JPEG,4,7,church,gas pump,0
+imagenette2-320/train/n03028079/n03028079_27079.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/n03028079_27188.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_27408.JPEG,4,5,church,French horn,0
+imagenette2-320/train/n03028079/n03028079_27545.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_2759.JPEG,4,2,church,cassette player,0
+imagenette2-320/train/n03028079/n03028079_28057.JPEG,4,1,church,English springer,0
+imagenette2-320/train/n03028079/n03028079_28243.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_28295.JPEG,4,2,church,cassette player,0
+imagenette2-320/train/n03028079/n03028079_2836.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_28505.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_2863.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_28806.JPEG,4,5,church,French horn,0
+imagenette2-320/train/n03028079/n03028079_29238.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_29449.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/n03028079_29556.JPEG,4,7,church,gas pump,0
+imagenette2-320/train/n03028079/n03028079_29713.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_29714.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_30176.JPEG,4,9,church,parachute,0
+imagenette2-320/train/n03028079/n03028079_30177.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_30204.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_3024.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/n03028079_3064.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_30858.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_30979.JPEG,4,1,church,English springer,0
+imagenette2-320/train/n03028079/n03028079_31015.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_31199.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_31324.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_31474.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/n03028079_3183.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/n03028079_31995.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_32056.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_3326.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_3389.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_33913.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_3395.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_34727.JPEG,4,1,church,English springer,0
+imagenette2-320/train/n03028079/n03028079_34763.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_3497.JPEG,4,5,church,French horn,0
+imagenette2-320/train/n03028079/n03028079_3549.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_35828.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_3583.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_3633.JPEG,4,7,church,gas pump,0
+imagenette2-320/train/n03028079/n03028079_36497.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_37246.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_3804.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/n03028079_3835.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_38969.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_3905.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_3925.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_39509.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_39807.JPEG,4,1,church,English springer,0
+imagenette2-320/train/n03028079/n03028079_39965.JPEG,4,1,church,English springer,0
+imagenette2-320/train/n03028079/n03028079_40565.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_4097.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_4204.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_43123.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_44245.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_4479.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/n03028079_44856.JPEG,4,7,church,gas pump,0
+imagenette2-320/train/n03028079/n03028079_4813.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_48955.JPEG,4,5,church,French horn,0
+imagenette2-320/train/n03028079/n03028079_4953.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_49798.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_5073.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_5076.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/n03028079_5153.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_51665.JPEG,4,7,church,gas pump,0
+imagenette2-320/train/n03028079/n03028079_53397.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_53734.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_53886.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_5424.JPEG,4,1,church,English springer,0
+imagenette2-320/train/n03028079/n03028079_54438.JPEG,4,7,church,gas pump,0
+imagenette2-320/train/n03028079/n03028079_56168.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_5655.JPEG,4,9,church,parachute,0
+imagenette2-320/train/n03028079/n03028079_5676.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_578.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_5829.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_5918.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_5934.JPEG,4,5,church,French horn,0
+imagenette2-320/train/n03028079/n03028079_59563.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_603.JPEG,4,7,church,gas pump,0
+imagenette2-320/train/n03028079/n03028079_6149.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_6204.JPEG,4,7,church,gas pump,0
+imagenette2-320/train/n03028079/n03028079_6248.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/n03028079_69.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_699.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/n03028079_7047.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_71703.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/n03028079_7234.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/n03028079_7246.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/n03028079_73549.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_76427.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_7644.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_78383.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_8027.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_8035.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_8306.JPEG,4,1,church,English springer,0
+imagenette2-320/train/n03028079/n03028079_8538.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_86729.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_878.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/n03028079_8989.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_9104.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_9125.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/n03028079_9438.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_9525.JPEG,4,0,church,tench,0
+imagenette2-320/train/n03028079/n03028079_95473.JPEG,4,4,church,church,1
+imagenette2-320/train/n03028079/n03028079_9563.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_9646.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03028079/n03028079_9674.JPEG,4,6,church,garbage truck,0
+imagenette2-320/train/n03028079/n03028079_9718.JPEG,4,3,church,chain saw,0
+imagenette2-320/train/n03394916/ILSVRC2012_val_00022204.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/ILSVRC2012_val_00028399.JPEG,5,4,French horn,church,0
+imagenette2-320/train/n03394916/ILSVRC2012_val_00041247.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/n03394916_1165.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_12887.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/n03394916_13216.JPEG,5,7,French horn,gas pump,0
+imagenette2-320/train/n03394916/n03394916_1326.JPEG,5,4,French horn,church,0
+imagenette2-320/train/n03394916/n03394916_13489.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_13899.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_14058.JPEG,5,4,French horn,church,0
+imagenette2-320/train/n03394916/n03394916_14568.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_14828.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_15114.JPEG,5,1,French horn,English springer,0
+imagenette2-320/train/n03394916/n03394916_16274.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_16324.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_17125.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_18898.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_19017.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_1906.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_19905.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_20446.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/n03394916_20609.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_21289.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/n03394916_23304.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_23333.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/n03394916_23645.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_24128.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/n03394916_24304.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_25775.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_26406.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_26903.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_26963.JPEG,5,7,French horn,gas pump,0
+imagenette2-320/train/n03394916/n03394916_2708.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_27139.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_27948.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_28073.JPEG,5,7,French horn,gas pump,0
+imagenette2-320/train/n03394916/n03394916_28107.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_28136.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_28544.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_28666.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_28926.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/n03394916_28977.JPEG,5,4,French horn,church,0
+imagenette2-320/train/n03394916/n03394916_29083.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_29285.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/n03394916_29324.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_29358.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/n03394916_29507.JPEG,5,4,French horn,church,0
+imagenette2-320/train/n03394916/n03394916_29949.JPEG,5,4,French horn,church,0
+imagenette2-320/train/n03394916/n03394916_29969.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_30204.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_30459.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_30648.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_3093.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_30968.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/n03394916_31586.JPEG,5,4,French horn,church,0
+imagenette2-320/train/n03394916/n03394916_31986.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_3228.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_32397.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_32448.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_32583.JPEG,5,7,French horn,gas pump,0
+imagenette2-320/train/n03394916/n03394916_32638.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_32644.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_32927.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_32929.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_32997.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_33008.JPEG,5,1,French horn,English springer,0
+imagenette2-320/train/n03394916/n03394916_33177.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_33248.JPEG,5,1,French horn,English springer,0
+imagenette2-320/train/n03394916/n03394916_33254.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_33308.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_33527.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_33806.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_34069.JPEG,5,7,French horn,gas pump,0
+imagenette2-320/train/n03394916/n03394916_34223.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_34299.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_34306.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_34553.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_34926.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_35133.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_35274.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_35315.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/n03394916_35357.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_35457.JPEG,5,1,French horn,English springer,0
+imagenette2-320/train/n03394916/n03394916_35649.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_35667.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/n03394916_35725.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_35869.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_35954.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_36057.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_36293.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_36334.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/n03394916_36495.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_36945.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_36966.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_3705.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_37095.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/n03394916_37186.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_37199.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_37285.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_37355.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_37384.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_37743.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_37817.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_37916.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_37979.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/n03394916_38223.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_38514.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_38515.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_38625.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_38716.JPEG,5,1,French horn,English springer,0
+imagenette2-320/train/n03394916/n03394916_38775.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_38828.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_39696.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_39846.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_39959.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_40093.JPEG,5,4,French horn,church,0
+imagenette2-320/train/n03394916/n03394916_40416.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_40655.JPEG,5,4,French horn,church,0
+imagenette2-320/train/n03394916/n03394916_40934.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_42376.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_42538.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_42589.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_427.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_42703.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_42959.JPEG,5,4,French horn,church,0
+imagenette2-320/train/n03394916/n03394916_43089.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_43315.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_43924.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_43973.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_43997.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_44204.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_44308.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_44395.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_44446.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/n03394916_44724.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_4473.JPEG,5,1,French horn,English springer,0
+imagenette2-320/train/n03394916/n03394916_44826.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_45517.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_46028.JPEG,5,7,French horn,gas pump,0
+imagenette2-320/train/n03394916/n03394916_46284.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_46395.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_46656.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_46795.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/n03394916_46989.JPEG,5,7,French horn,gas pump,0
+imagenette2-320/train/n03394916/n03394916_47296.JPEG,5,1,French horn,English springer,0
+imagenette2-320/train/n03394916/n03394916_48064.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_48463.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_49516.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_49986.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_50206.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_51495.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_51543.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_52126.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/n03394916_52259.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_52964.JPEG,5,1,French horn,English springer,0
+imagenette2-320/train/n03394916/n03394916_53429.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_53658.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_54113.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_54643.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_54679.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_55076.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_55505.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_56033.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_57685.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_57855.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_57936.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_58049.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_58349.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/n03394916_58454.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_58467.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/n03394916_58527.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/n03394916_58685.JPEG,5,3,French horn,chain saw,0
+imagenette2-320/train/n03394916/n03394916_58826.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_59.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_6037.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_60489.JPEG,5,7,French horn,gas pump,0
+imagenette2-320/train/n03394916/n03394916_60989.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_62153.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_62619.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_6334.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_63965.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_6694.JPEG,5,4,French horn,church,0
+imagenette2-320/train/n03394916/n03394916_68097.JPEG,5,0,French horn,tench,0
+imagenette2-320/train/n03394916/n03394916_6867.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_68856.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_6934.JPEG,5,7,French horn,gas pump,0
+imagenette2-320/train/n03394916/n03394916_6976.JPEG,5,2,French horn,cassette player,0
+imagenette2-320/train/n03394916/n03394916_7095.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_70959.JPEG,5,6,French horn,garbage truck,0
+imagenette2-320/train/n03394916/n03394916_7453.JPEG,5,5,French horn,French horn,1
+imagenette2-320/train/n03394916/n03394916_8675.JPEG,5,4,French horn,church,0
+imagenette2-320/train/n03417042/ILSVRC2012_val_00005094.JPEG,6,1,garbage truck,English springer,0
+imagenette2-320/train/n03417042/ILSVRC2012_val_00013925.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/ILSVRC2012_val_00019147.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/ILSVRC2012_val_00029377.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/ILSVRC2012_val_00039069.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/ILSVRC2012_val_00046913.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_10033.JPEG,6,7,garbage truck,gas pump,0
+imagenette2-320/train/n03417042/n03417042_10099.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_10289.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_10584.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_10676.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_10754.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_10858.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_10965.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_11166.JPEG,6,4,garbage truck,church,0
+imagenette2-320/train/n03417042/n03417042_11306.JPEG,6,7,garbage truck,gas pump,0
+imagenette2-320/train/n03417042/n03417042_11318.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_11334.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_11393.JPEG,6,7,garbage truck,gas pump,0
+imagenette2-320/train/n03417042/n03417042_11558.JPEG,6,4,garbage truck,church,0
+imagenette2-320/train/n03417042/n03417042_11603.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_11779.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_118.JPEG,6,2,garbage truck,cassette player,0
+imagenette2-320/train/n03417042/n03417042_12133.JPEG,6,3,garbage truck,chain saw,0
+imagenette2-320/train/n03417042/n03417042_12145.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_12219.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_12235.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_12284.JPEG,6,7,garbage truck,gas pump,0
+imagenette2-320/train/n03417042/n03417042_12328.JPEG,6,3,garbage truck,chain saw,0
+imagenette2-320/train/n03417042/n03417042_12486.JPEG,6,5,garbage truck,French horn,0
+imagenette2-320/train/n03417042/n03417042_1258.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_12765.JPEG,6,4,garbage truck,church,0
+imagenette2-320/train/n03417042/n03417042_13013.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_13055.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_13243.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_1336.JPEG,6,4,garbage truck,church,0
+imagenette2-320/train/n03417042/n03417042_13577.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_13635.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_13824.JPEG,6,7,garbage truck,gas pump,0
+imagenette2-320/train/n03417042/n03417042_14459.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_15078.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_1578.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_16087.JPEG,6,4,garbage truck,church,0
+imagenette2-320/train/n03417042/n03417042_16149.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_16389.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_17616.JPEG,6,7,garbage truck,gas pump,0
+imagenette2-320/train/n03417042/n03417042_17645.JPEG,6,5,garbage truck,French horn,0
+imagenette2-320/train/n03417042/n03417042_17726.JPEG,6,7,garbage truck,gas pump,0
+imagenette2-320/train/n03417042/n03417042_17757.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_17839.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_17916.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_17979.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_18099.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_18169.JPEG,6,3,garbage truck,chain saw,0
+imagenette2-320/train/n03417042/n03417042_18196.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_18253.JPEG,6,4,garbage truck,church,0
+imagenette2-320/train/n03417042/n03417042_18374.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_18589.JPEG,6,1,garbage truck,English springer,0
+imagenette2-320/train/n03417042/n03417042_18603.JPEG,6,7,garbage truck,gas pump,0
+imagenette2-320/train/n03417042/n03417042_18615.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_18738.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_18743.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_19047.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_19158.JPEG,6,5,garbage truck,French horn,0
+imagenette2-320/train/n03417042/n03417042_19203.JPEG,6,5,garbage truck,French horn,0
+imagenette2-320/train/n03417042/n03417042_19476.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_19479.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_19596.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_1963.JPEG,6,4,garbage truck,church,0
+imagenette2-320/train/n03417042/n03417042_19958.JPEG,6,3,garbage truck,chain saw,0
+imagenette2-320/train/n03417042/n03417042_2029.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_2035.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_20609.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_20736.JPEG,6,3,garbage truck,chain saw,0
+imagenette2-320/train/n03417042/n03417042_21199.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_21226.JPEG,6,7,garbage truck,gas pump,0
+imagenette2-320/train/n03417042/n03417042_2139.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_2156.JPEG,6,3,garbage truck,chain saw,0
+imagenette2-320/train/n03417042/n03417042_2204.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_22297.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_2236.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_22635.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_22709.JPEG,6,5,garbage truck,French horn,0
+imagenette2-320/train/n03417042/n03417042_23067.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_23149.JPEG,6,7,garbage truck,gas pump,0
+imagenette2-320/train/n03417042/n03417042_23296.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_234.JPEG,6,5,garbage truck,French horn,0
+imagenette2-320/train/n03417042/n03417042_23888.JPEG,6,7,garbage truck,gas pump,0
+imagenette2-320/train/n03417042/n03417042_24785.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_2515.JPEG,6,3,garbage truck,chain saw,0
+imagenette2-320/train/n03417042/n03417042_2563.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_25753.JPEG,6,3,garbage truck,chain saw,0
+imagenette2-320/train/n03417042/n03417042_2654.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_26843.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_26969.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_27015.JPEG,6,3,garbage truck,chain saw,0
+imagenette2-320/train/n03417042/n03417042_27113.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_27404.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_27497.JPEG,6,4,garbage truck,church,0
+imagenette2-320/train/n03417042/n03417042_27546.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_2778.JPEG,6,1,garbage truck,English springer,0
+imagenette2-320/train/n03417042/n03417042_28657.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_28707.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_28773.JPEG,6,3,garbage truck,chain saw,0
+imagenette2-320/train/n03417042/n03417042_29074.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_29083.JPEG,6,3,garbage truck,chain saw,0
+imagenette2-320/train/n03417042/n03417042_29267.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_3025.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_303.JPEG,6,4,garbage truck,church,0
+imagenette2-320/train/n03417042/n03417042_3047.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_3065.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_3066.JPEG,6,3,garbage truck,chain saw,0
+imagenette2-320/train/n03417042/n03417042_3214.JPEG,6,3,garbage truck,chain saw,0
+imagenette2-320/train/n03417042/n03417042_3298.JPEG,6,7,garbage truck,gas pump,0
+imagenette2-320/train/n03417042/n03417042_3398.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_3518.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_3599.JPEG,6,8,garbage truck,golf ball,0
+imagenette2-320/train/n03417042/n03417042_3643.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_3679.JPEG,6,1,garbage truck,English springer,0
+imagenette2-320/train/n03417042/n03417042_3739.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_3789.JPEG,6,7,garbage truck,gas pump,0
+imagenette2-320/train/n03417042/n03417042_3807.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_3829.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_3886.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_4216.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_4258.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_4489.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_4645.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_4655.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_4665.JPEG,6,5,garbage truck,French horn,0
+imagenette2-320/train/n03417042/n03417042_4675.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_4883.JPEG,6,4,garbage truck,church,0
+imagenette2-320/train/n03417042/n03417042_4934.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_495.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_4969.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_5003.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_5098.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_5136.JPEG,6,7,garbage truck,gas pump,0
+imagenette2-320/train/n03417042/n03417042_5218.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_5235.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_5396.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_5406.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_5503.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_5508.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_5514.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_5576.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_5648.JPEG,6,5,garbage truck,French horn,0
+imagenette2-320/train/n03417042/n03417042_5659.JPEG,6,8,garbage truck,golf ball,0
+imagenette2-320/train/n03417042/n03417042_5748.JPEG,6,1,garbage truck,English springer,0
+imagenette2-320/train/n03417042/n03417042_5757.JPEG,6,5,garbage truck,French horn,0
+imagenette2-320/train/n03417042/n03417042_5809.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_5905.JPEG,6,4,garbage truck,church,0
+imagenette2-320/train/n03417042/n03417042_5923.JPEG,6,5,garbage truck,French horn,0
+imagenette2-320/train/n03417042/n03417042_6247.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_6327.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_634.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_6419.JPEG,6,4,garbage truck,church,0
+imagenette2-320/train/n03417042/n03417042_6539.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_6585.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_6654.JPEG,6,5,garbage truck,French horn,0
+imagenette2-320/train/n03417042/n03417042_6685.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_6734.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_6749.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_6903.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_7013.JPEG,6,3,garbage truck,chain saw,0
+imagenette2-320/train/n03417042/n03417042_7036.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_7204.JPEG,6,3,garbage truck,chain saw,0
+imagenette2-320/train/n03417042/n03417042_7458.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_7485.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_7615.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_7693.JPEG,6,4,garbage truck,church,0
+imagenette2-320/train/n03417042/n03417042_7797.JPEG,6,7,garbage truck,gas pump,0
+imagenette2-320/train/n03417042/n03417042_8119.JPEG,6,5,garbage truck,French horn,0
+imagenette2-320/train/n03417042/n03417042_8145.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_8248.JPEG,6,3,garbage truck,chain saw,0
+imagenette2-320/train/n03417042/n03417042_8439.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_8588.JPEG,6,1,garbage truck,English springer,0
+imagenette2-320/train/n03417042/n03417042_8707.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_8746.JPEG,6,3,garbage truck,chain saw,0
+imagenette2-320/train/n03417042/n03417042_8887.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_8919.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_8928.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_8935.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_908.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_9194.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_9234.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_9238.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_9254.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_943.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03417042/n03417042_9935.JPEG,6,6,garbage truck,garbage truck,1
+imagenette2-320/train/n03417042/n03417042_9984.JPEG,6,1,garbage truck,English springer,0
+imagenette2-320/train/n03417042/n03417042_999.JPEG,6,0,garbage truck,tench,0
+imagenette2-320/train/n03425413/ILSVRC2012_val_00002498.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/ILSVRC2012_val_00013436.JPEG,7,2,gas pump,cassette player,0
+imagenette2-320/train/n03425413/ILSVRC2012_val_00017469.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/ILSVRC2012_val_00018516.JPEG,7,3,gas pump,chain saw,0
+imagenette2-320/train/n03425413/ILSVRC2012_val_00019667.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/ILSVRC2012_val_00037555.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_10387.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_10394.JPEG,7,4,gas pump,church,0
+imagenette2-320/train/n03425413/n03425413_10537.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_106.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_10663.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_10747.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_10784.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_10825.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_10955.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_11054.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_11123.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_11325.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_11356.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_11367.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_11396.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_12287.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_12729.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_12743.JPEG,7,4,gas pump,church,0
+imagenette2-320/train/n03425413/n03425413_12788.JPEG,7,4,gas pump,church,0
+imagenette2-320/train/n03425413/n03425413_12829.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_1284.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_12869.JPEG,7,4,gas pump,church,0
+imagenette2-320/train/n03425413/n03425413_12888.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_12984.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_13025.JPEG,7,5,gas pump,French horn,0
+imagenette2-320/train/n03425413/n03425413_13028.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_1306.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_13066.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_13096.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_13256.JPEG,7,5,gas pump,French horn,0
+imagenette2-320/train/n03425413/n03425413_13283.JPEG,7,5,gas pump,French horn,0
+imagenette2-320/train/n03425413/n03425413_13324.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_13353.JPEG,7,5,gas pump,French horn,0
+imagenette2-320/train/n03425413/n03425413_13369.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_13489.JPEG,7,3,gas pump,chain saw,0
+imagenette2-320/train/n03425413/n03425413_1359.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_13603.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_13708.JPEG,7,4,gas pump,church,0
+imagenette2-320/train/n03425413/n03425413_13769.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_13958.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_14039.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_14069.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_14136.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_14144.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_14186.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_14206.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_14253.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_14257.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_14376.JPEG,7,1,gas pump,English springer,0
+imagenette2-320/train/n03425413/n03425413_14427.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_14445.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_14536.JPEG,7,4,gas pump,church,0
+imagenette2-320/train/n03425413/n03425413_14645.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_14708.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_14755.JPEG,7,0,gas pump,tench,0
+imagenette2-320/train/n03425413/n03425413_14779.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_14783.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_14793.JPEG,7,3,gas pump,chain saw,0
+imagenette2-320/train/n03425413/n03425413_14923.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_14935.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_14946.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_14969.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_15195.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_15276.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_15355.JPEG,7,3,gas pump,chain saw,0
+imagenette2-320/train/n03425413/n03425413_15469.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_15969.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_16109.JPEG,7,8,gas pump,golf ball,0
+imagenette2-320/train/n03425413/n03425413_16458.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_16608.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_16724.JPEG,7,1,gas pump,English springer,0
+imagenette2-320/train/n03425413/n03425413_16777.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_16864.JPEG,7,3,gas pump,chain saw,0
+imagenette2-320/train/n03425413/n03425413_16936.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_16965.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_17208.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_17314.JPEG,7,4,gas pump,church,0
+imagenette2-320/train/n03425413/n03425413_17399.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_17518.JPEG,7,5,gas pump,French horn,0
+imagenette2-320/train/n03425413/n03425413_17538.JPEG,7,4,gas pump,church,0
+imagenette2-320/train/n03425413/n03425413_1769.JPEG,7,4,gas pump,church,0
+imagenette2-320/train/n03425413/n03425413_17745.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_17833.JPEG,7,5,gas pump,French horn,0
+imagenette2-320/train/n03425413/n03425413_1829.JPEG,7,2,gas pump,cassette player,0
+imagenette2-320/train/n03425413/n03425413_18478.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_1854.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_18623.JPEG,7,4,gas pump,church,0
+imagenette2-320/train/n03425413/n03425413_18916.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_18918.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_18953.JPEG,7,5,gas pump,French horn,0
+imagenette2-320/train/n03425413/n03425413_19018.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_19055.JPEG,7,4,gas pump,church,0
+imagenette2-320/train/n03425413/n03425413_19113.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_19119.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_19208.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_19225.JPEG,7,3,gas pump,chain saw,0
+imagenette2-320/train/n03425413/n03425413_19378.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_19405.JPEG,7,4,gas pump,church,0
+imagenette2-320/train/n03425413/n03425413_19574.JPEG,7,0,gas pump,tench,0
+imagenette2-320/train/n03425413/n03425413_19733.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_19956.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_20168.JPEG,7,2,gas pump,cassette player,0
+imagenette2-320/train/n03425413/n03425413_20199.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_20277.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_20313.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_20327.JPEG,7,0,gas pump,tench,0
+imagenette2-320/train/n03425413/n03425413_20386.JPEG,7,3,gas pump,chain saw,0
+imagenette2-320/train/n03425413/n03425413_20484.JPEG,7,3,gas pump,chain saw,0
+imagenette2-320/train/n03425413/n03425413_20557.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_20558.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_20624.JPEG,7,5,gas pump,French horn,0
+imagenette2-320/train/n03425413/n03425413_20713.JPEG,7,2,gas pump,cassette player,0
+imagenette2-320/train/n03425413/n03425413_20828.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_20836.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_20927.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_2103.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_21059.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_21104.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_21225.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_21285.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_21288.JPEG,7,3,gas pump,chain saw,0
+imagenette2-320/train/n03425413/n03425413_2129.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_21314.JPEG,7,5,gas pump,French horn,0
+imagenette2-320/train/n03425413/n03425413_21315.JPEG,7,0,gas pump,tench,0
+imagenette2-320/train/n03425413/n03425413_21425.JPEG,7,4,gas pump,church,0
+imagenette2-320/train/n03425413/n03425413_21507.JPEG,7,3,gas pump,chain saw,0
+imagenette2-320/train/n03425413/n03425413_21766.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_21996.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_22005.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_24155.JPEG,7,5,gas pump,French horn,0
+imagenette2-320/train/n03425413/n03425413_244.JPEG,7,1,gas pump,English springer,0
+imagenette2-320/train/n03425413/n03425413_24914.JPEG,7,2,gas pump,cassette player,0
+imagenette2-320/train/n03425413/n03425413_2586.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_2588.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_26013.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_26097.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_26213.JPEG,7,2,gas pump,cassette player,0
+imagenette2-320/train/n03425413/n03425413_2625.JPEG,7,2,gas pump,cassette player,0
+imagenette2-320/train/n03425413/n03425413_26733.JPEG,7,5,gas pump,French horn,0
+imagenette2-320/train/n03425413/n03425413_26983.JPEG,7,4,gas pump,church,0
+imagenette2-320/train/n03425413/n03425413_2717.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_31799.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_33015.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_3408.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_3493.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_356.JPEG,7,5,gas pump,French horn,0
+imagenette2-320/train/n03425413/n03425413_4249.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_4827.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_486.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_4885.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_503.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_5716.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_5724.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_596.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_5969.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_6695.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_6994.JPEG,7,5,gas pump,French horn,0
+imagenette2-320/train/n03425413/n03425413_7064.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_719.JPEG,7,4,gas pump,church,0
+imagenette2-320/train/n03425413/n03425413_729.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_7378.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_7443.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_7487.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_7659.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_7794.JPEG,7,3,gas pump,chain saw,0
+imagenette2-320/train/n03425413/n03425413_7884.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_7995.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_8003.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_8078.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_8303.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_8394.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_8428.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_8567.JPEG,7,0,gas pump,tench,0
+imagenette2-320/train/n03425413/n03425413_8596.JPEG,7,7,gas pump,gas pump,1
+imagenette2-320/train/n03425413/n03425413_8646.JPEG,7,4,gas pump,church,0
+imagenette2-320/train/n03425413/n03425413_8653.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_9117.JPEG,7,5,gas pump,French horn,0
+imagenette2-320/train/n03425413/n03425413_9668.JPEG,7,6,gas pump,garbage truck,0
+imagenette2-320/train/n03425413/n03425413_9748.JPEG,7,2,gas pump,cassette player,0
+imagenette2-320/train/n03425413/n03425413_9839.JPEG,7,3,gas pump,chain saw,0
+imagenette2-320/train/n03445777/ILSVRC2012_val_00002314.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/ILSVRC2012_val_00007755.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/ILSVRC2012_val_00026194.JPEG,8,3,golf ball,chain saw,0
+imagenette2-320/train/n03445777/ILSVRC2012_val_00036755.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_10008.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_10127.JPEG,8,4,golf ball,church,0
+imagenette2-320/train/n03445777/n03445777_10167.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_1036.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_10425.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_1057.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_10583.JPEG,8,1,golf ball,English springer,0
+imagenette2-320/train/n03445777/n03445777_10657.JPEG,8,3,golf ball,chain saw,0
+imagenette2-320/train/n03445777/n03445777_10676.JPEG,8,5,golf ball,French horn,0
+imagenette2-320/train/n03445777/n03445777_10689.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_10723.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_1107.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_11347.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_11483.JPEG,8,7,golf ball,gas pump,0
+imagenette2-320/train/n03445777/n03445777_11973.JPEG,8,3,golf ball,chain saw,0
+imagenette2-320/train/n03445777/n03445777_12117.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_12143.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_1217.JPEG,8,2,golf ball,cassette player,0
+imagenette2-320/train/n03445777/n03445777_12724.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_12789.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_13257.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_1334.JPEG,8,3,golf ball,chain saw,0
+imagenette2-320/train/n03445777/n03445777_13414.JPEG,8,6,golf ball,garbage truck,0
+imagenette2-320/train/n03445777/n03445777_13455.JPEG,8,1,golf ball,English springer,0
+imagenette2-320/train/n03445777/n03445777_13457.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_13579.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_13759.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_138.JPEG,8,1,golf ball,English springer,0
+imagenette2-320/train/n03445777/n03445777_13918.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_13924.JPEG,8,4,golf ball,church,0
+imagenette2-320/train/n03445777/n03445777_1419.JPEG,8,1,golf ball,English springer,0
+imagenette2-320/train/n03445777/n03445777_14335.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_14399.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_14496.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_14706.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_1475.JPEG,8,4,golf ball,church,0
+imagenette2-320/train/n03445777/n03445777_14789.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_1519.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_15294.JPEG,8,7,golf ball,gas pump,0
+imagenette2-320/train/n03445777/n03445777_15469.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_15656.JPEG,8,4,golf ball,church,0
+imagenette2-320/train/n03445777/n03445777_15779.JPEG,8,4,golf ball,church,0
+imagenette2-320/train/n03445777/n03445777_15875.JPEG,8,3,golf ball,chain saw,0
+imagenette2-320/train/n03445777/n03445777_16036.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_16083.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_16294.JPEG,8,2,golf ball,cassette player,0
+imagenette2-320/train/n03445777/n03445777_16413.JPEG,8,6,golf ball,garbage truck,0
+imagenette2-320/train/n03445777/n03445777_16733.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_17104.JPEG,8,1,golf ball,English springer,0
+imagenette2-320/train/n03445777/n03445777_17703.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_17833.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_18068.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_1817.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_18388.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_18603.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_18643.JPEG,8,1,golf ball,English springer,0
+imagenette2-320/train/n03445777/n03445777_189.JPEG,8,4,golf ball,church,0
+imagenette2-320/train/n03445777/n03445777_1908.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_19765.JPEG,8,1,golf ball,English springer,0
+imagenette2-320/train/n03445777/n03445777_19933.JPEG,8,2,golf ball,cassette player,0
+imagenette2-320/train/n03445777/n03445777_20724.JPEG,8,5,golf ball,French horn,0
+imagenette2-320/train/n03445777/n03445777_20726.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_2078.JPEG,8,2,golf ball,cassette player,0
+imagenette2-320/train/n03445777/n03445777_2123.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_2133.JPEG,8,1,golf ball,English springer,0
+imagenette2-320/train/n03445777/n03445777_2157.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_2158.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_2177.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_2194.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_2269.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_2318.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_24.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_2463.JPEG,8,7,golf ball,gas pump,0
+imagenette2-320/train/n03445777/n03445777_2486.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_2526.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_2555.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_2557.JPEG,8,6,golf ball,garbage truck,0
+imagenette2-320/train/n03445777/n03445777_2608.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_2634.JPEG,8,4,golf ball,church,0
+imagenette2-320/train/n03445777/n03445777_2745.JPEG,8,6,golf ball,garbage truck,0
+imagenette2-320/train/n03445777/n03445777_278.JPEG,8,1,golf ball,English springer,0
+imagenette2-320/train/n03445777/n03445777_2814.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_3.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_3036.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_3064.JPEG,8,6,golf ball,garbage truck,0
+imagenette2-320/train/n03445777/n03445777_3134.JPEG,8,6,golf ball,garbage truck,0
+imagenette2-320/train/n03445777/n03445777_3166.JPEG,8,3,golf ball,chain saw,0
+imagenette2-320/train/n03445777/n03445777_3254.JPEG,8,7,golf ball,gas pump,0
+imagenette2-320/train/n03445777/n03445777_3283.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_3324.JPEG,8,3,golf ball,chain saw,0
+imagenette2-320/train/n03445777/n03445777_333.JPEG,8,1,golf ball,English springer,0
+imagenette2-320/train/n03445777/n03445777_3345.JPEG,8,3,golf ball,chain saw,0
+imagenette2-320/train/n03445777/n03445777_3356.JPEG,8,4,golf ball,church,0
+imagenette2-320/train/n03445777/n03445777_3456.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_3497.JPEG,8,6,golf ball,garbage truck,0
+imagenette2-320/train/n03445777/n03445777_3539.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_3595.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_3673.JPEG,8,1,golf ball,English springer,0
+imagenette2-320/train/n03445777/n03445777_3829.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_3836.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_3865.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_3927.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_3928.JPEG,8,9,golf ball,parachute,0
+imagenette2-320/train/n03445777/n03445777_3966.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_399.JPEG,8,1,golf ball,English springer,0
+imagenette2-320/train/n03445777/n03445777_4028.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_4089.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_4099.JPEG,8,3,golf ball,chain saw,0
+imagenette2-320/train/n03445777/n03445777_4123.JPEG,8,1,golf ball,English springer,0
+imagenette2-320/train/n03445777/n03445777_416.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_4173.JPEG,8,1,golf ball,English springer,0
+imagenette2-320/train/n03445777/n03445777_4188.JPEG,8,1,golf ball,English springer,0
+imagenette2-320/train/n03445777/n03445777_4239.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_424.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_4249.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_4333.JPEG,8,7,golf ball,gas pump,0
+imagenette2-320/train/n03445777/n03445777_4426.JPEG,8,5,golf ball,French horn,0
+imagenette2-320/train/n03445777/n03445777_4475.JPEG,8,4,golf ball,church,0
+imagenette2-320/train/n03445777/n03445777_4533.JPEG,8,4,golf ball,church,0
+imagenette2-320/train/n03445777/n03445777_455.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_4708.JPEG,8,1,golf ball,English springer,0
+imagenette2-320/train/n03445777/n03445777_487.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_4929.JPEG,8,4,golf ball,church,0
+imagenette2-320/train/n03445777/n03445777_5043.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_5125.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_5143.JPEG,8,2,golf ball,cassette player,0
+imagenette2-320/train/n03445777/n03445777_5194.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_5224.JPEG,8,7,golf ball,gas pump,0
+imagenette2-320/train/n03445777/n03445777_5289.JPEG,8,6,golf ball,garbage truck,0
+imagenette2-320/train/n03445777/n03445777_5373.JPEG,8,1,golf ball,English springer,0
+imagenette2-320/train/n03445777/n03445777_5463.JPEG,8,2,golf ball,cassette player,0
+imagenette2-320/train/n03445777/n03445777_5469.JPEG,8,6,golf ball,garbage truck,0
+imagenette2-320/train/n03445777/n03445777_5723.JPEG,8,7,golf ball,gas pump,0
+imagenette2-320/train/n03445777/n03445777_5765.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_584.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_585.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_5893.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_5979.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_6033.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_607.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_6134.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_6276.JPEG,8,1,golf ball,English springer,0
+imagenette2-320/train/n03445777/n03445777_6324.JPEG,8,5,golf ball,French horn,0
+imagenette2-320/train/n03445777/n03445777_6396.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_6415.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_6537.JPEG,8,1,golf ball,English springer,0
+imagenette2-320/train/n03445777/n03445777_6545.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_6574.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_6606.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_663.JPEG,8,6,golf ball,garbage truck,0
+imagenette2-320/train/n03445777/n03445777_6759.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_6789.JPEG,8,5,golf ball,French horn,0
+imagenette2-320/train/n03445777/n03445777_679.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_6854.JPEG,8,1,golf ball,English springer,0
+imagenette2-320/train/n03445777/n03445777_6856.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_7118.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_7255.JPEG,8,3,golf ball,chain saw,0
+imagenette2-320/train/n03445777/n03445777_7336.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_748.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_7647.JPEG,8,3,golf ball,chain saw,0
+imagenette2-320/train/n03445777/n03445777_7756.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_7767.JPEG,8,1,golf ball,English springer,0
+imagenette2-320/train/n03445777/n03445777_7864.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_7945.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_7947.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_8015.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_8016.JPEG,8,3,golf ball,chain saw,0
+imagenette2-320/train/n03445777/n03445777_806.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_819.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_8289.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_833.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_8394.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_8544.JPEG,8,7,golf ball,gas pump,0
+imagenette2-320/train/n03445777/n03445777_866.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_8779.JPEG,8,4,golf ball,church,0
+imagenette2-320/train/n03445777/n03445777_889.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_8986.JPEG,8,3,golf ball,chain saw,0
+imagenette2-320/train/n03445777/n03445777_9056.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_9105.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_9236.JPEG,8,3,golf ball,chain saw,0
+imagenette2-320/train/n03445777/n03445777_9289.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_9379.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_9438.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03445777/n03445777_9908.JPEG,8,0,golf ball,tench,0
+imagenette2-320/train/n03445777/n03445777_9939.JPEG,8,4,golf ball,church,0
+imagenette2-320/train/n03445777/n03445777_9966.JPEG,8,8,golf ball,golf ball,1
+imagenette2-320/train/n03888257/ILSVRC2012_val_00009593.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/ILSVRC2012_val_00017919.JPEG,9,8,parachute,golf ball,0
+imagenette2-320/train/n03888257/ILSVRC2012_val_00018229.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/ILSVRC2012_val_00020698.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/ILSVRC2012_val_00023107.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/ILSVRC2012_val_00026575.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/ILSVRC2012_val_00029149.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_10014.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_10495.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_10639.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_10653.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_10703.JPEG,9,2,parachute,cassette player,0
+imagenette2-320/train/n03888257/n03888257_10775.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_10933.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_10949.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_11014.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_11053.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_11187.JPEG,9,7,parachute,gas pump,0
+imagenette2-320/train/n03888257/n03888257_11237.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_1135.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_11587.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_11593.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_11628.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_1175.JPEG,9,7,parachute,gas pump,0
+imagenette2-320/train/n03888257/n03888257_11943.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_12055.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_12094.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_12323.JPEG,9,4,parachute,church,0
+imagenette2-320/train/n03888257/n03888257_12413.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_12568.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_12628.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_12816.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_13075.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_13184.JPEG,9,4,parachute,church,0
+imagenette2-320/train/n03888257/n03888257_13283.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_13315.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_14019.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_14304.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_14368.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_14974.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_1517.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_15486.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_15777.JPEG,9,4,parachute,church,0
+imagenette2-320/train/n03888257/n03888257_15816.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_1593.JPEG,9,4,parachute,church,0
+imagenette2-320/train/n03888257/n03888257_1608.JPEG,9,2,parachute,cassette player,0
+imagenette2-320/train/n03888257/n03888257_16173.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_16223.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_16256.JPEG,9,4,parachute,church,0
+imagenette2-320/train/n03888257/n03888257_16299.JPEG,9,4,parachute,church,0
+imagenette2-320/train/n03888257/n03888257_16403.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_16446.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_16764.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_17269.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_17703.JPEG,9,4,parachute,church,0
+imagenette2-320/train/n03888257/n03888257_17708.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_17727.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_17783.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_17999.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_18.JPEG,9,5,parachute,French horn,0
+imagenette2-320/train/n03888257/n03888257_18055.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_18127.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_18947.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_19139.JPEG,9,5,parachute,French horn,0
+imagenette2-320/train/n03888257/n03888257_19484.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_19707.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_2007.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_20114.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_20206.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_20433.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_20649.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_21159.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_21346.JPEG,9,4,parachute,church,0
+imagenette2-320/train/n03888257/n03888257_226.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_22703.JPEG,9,7,parachute,gas pump,0
+imagenette2-320/train/n03888257/n03888257_22956.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_23023.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_23069.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_23198.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_23204.JPEG,9,4,parachute,church,0
+imagenette2-320/train/n03888257/n03888257_23265.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_2327.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_23776.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_23815.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_23868.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_24025.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_24204.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_2499.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_25224.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_25456.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_25509.JPEG,9,5,parachute,French horn,0
+imagenette2-320/train/n03888257/n03888257_25565.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_25703.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_25706.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_26785.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_2747.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_2778.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_27983.JPEG,9,2,parachute,cassette player,0
+imagenette2-320/train/n03888257/n03888257_27996.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_28496.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_28999.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_2924.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_297.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_30018.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_3013.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_30185.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_30279.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_30668.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_30899.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_30916.JPEG,9,5,parachute,French horn,0
+imagenette2-320/train/n03888257/n03888257_30997.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_31075.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_31203.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_31296.JPEG,9,4,parachute,church,0
+imagenette2-320/train/n03888257/n03888257_31839.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_31987.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_32247.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_33668.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_34023.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_35223.JPEG,9,5,parachute,French horn,0
+imagenette2-320/train/n03888257/n03888257_35555.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_3595.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_3607.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_36129.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_36278.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_36317.JPEG,9,7,parachute,gas pump,0
+imagenette2-320/train/n03888257/n03888257_36594.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_36937.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_37008.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_37553.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_37623.JPEG,9,5,parachute,French horn,0
+imagenette2-320/train/n03888257/n03888257_3797.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_38256.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_3875.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_38818.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_41069.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_4117.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_4259.JPEG,9,5,parachute,French horn,0
+imagenette2-320/train/n03888257/n03888257_4348.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_43663.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_4446.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_44916.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_45277.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_4553.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_4607.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_46696.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_4919.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_49674.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_50106.JPEG,9,2,parachute,cassette player,0
+imagenette2-320/train/n03888257/n03888257_51188.JPEG,9,7,parachute,gas pump,0
+imagenette2-320/train/n03888257/n03888257_5293.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_5316.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_5388.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_5543.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_5565.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_55677.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_5599.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_5653.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_5703.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_57973.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_5893.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_5915.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_5939.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_59397.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_6028.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_61007.JPEG,9,5,parachute,French horn,0
+imagenette2-320/train/n03888257/n03888257_61136.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_61633.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_6215.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_62457.JPEG,9,8,parachute,golf ball,0
+imagenette2-320/train/n03888257/n03888257_6309.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_6338.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_6358.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_6544.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_6573.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_65828.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_6663.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_6738.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_68953.JPEG,9,5,parachute,French horn,0
+imagenette2-320/train/n03888257/n03888257_69366.JPEG,9,4,parachute,church,0
+imagenette2-320/train/n03888257/n03888257_7027.JPEG,9,1,parachute,English springer,0
+imagenette2-320/train/n03888257/n03888257_71069.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_73.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_74795.JPEG,9,5,parachute,French horn,0
+imagenette2-320/train/n03888257/n03888257_8275.JPEG,9,6,parachute,garbage truck,0
+imagenette2-320/train/n03888257/n03888257_9059.JPEG,9,9,parachute,parachute,1
+imagenette2-320/train/n03888257/n03888257_9408.JPEG,9,4,parachute,church,0
+imagenette2-320/train/n03888257/n03888257_9444.JPEG,9,0,parachute,tench,0
+imagenette2-320/train/n03888257/n03888257_9488.JPEG,9,2,parachute,cassette player,0
+imagenette2-320/train/n03888257/n03888257_949.JPEG,9,3,parachute,chain saw,0
+imagenette2-320/train/n03888257/n03888257_9529.JPEG,9,2,parachute,cassette player,0
+imagenette2-320/train/n03888257/n03888257_9874.JPEG,9,3,parachute,chain saw,0

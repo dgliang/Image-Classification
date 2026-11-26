@@ -1,0 +1,18 @@
+{
+  "accuracy": 0.3616684266103485,
+  "macro_f1": 0.3614175054534706,
+  "sample_count": 1894,
+  "dataset": "imagenette",
+  "feature": "bow",
+  "classifier": "knn",
+  "parameter": 7,
+  "stage": "validate",
+  "profile": "full",
+  "run_id": "3d87e7f9da49",
+  "feature_dim": 256,
+  "train_count": 7575,
+  "fit_seconds": 0.0028728000179398805,
+  "predict_seconds": 0.1250685999984853,
+  "train_feature_wall_seconds": 123.67062540000188,
+  "eval_feature_wall_seconds": 142.09695030000876
+}

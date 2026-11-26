@@ -1,0 +1,18 @@
+{
+  "vocabulary": {},
+  "train_matrix_wall_seconds": 24.106709799991222,
+  "eval_matrix_wall_seconds": 6.419708000001265,
+  "train": {
+    "cache_hits": 0,
+    "cache_misses": 3600,
+    "zero_sift_images": 0,
+    "original_extraction_seconds": 12.122099800995784
+  },
+  "evaluation": {
+    "cache_hits": 0,
+    "cache_misses": 900,
+    "zero_sift_images": 0,
+    "original_extraction_seconds": 3.3323632003739476
+  },
+  "note": "Wall time includes cache IO/BoW encoding; original extraction time is stored per image."
+}
