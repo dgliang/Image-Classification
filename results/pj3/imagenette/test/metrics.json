@@ -1,0 +1,26 @@
+{
+  "accuracy": 0.9676433121019108,
+  "macro_f1": 0.967405609809183,
+  "sample_count": 3925,
+  "dataset": "imagenette",
+  "classes": [
+    "tench",
+    "English springer",
+    "cassette player",
+    "chain saw",
+    "church",
+    "French horn",
+    "garbage truck",
+    "gas pump",
+    "golf ball",
+    "parachute"
+  ],
+  "manifest_sha256": "9567331054a2f27ad610c7bebf9c6216b8bf7c96bdc7a873b240ba608ac60c49",
+  "limit_per_class": 0,
+  "seed": 42,
+  "weights": "imagenet",
+  "lr": 0.0001,
+  "batch_size": 32,
+  "epoch": 29,
+  "trained_on": "fit+val"
+}

@@ -1,15 +1,14 @@
-# 图像分类实验
+# Image-Classification 图像分类实验
 
-PJ2 使用 HSV 直方图和 SIFT 词袋进行分类。PJ3 预留给 ResNet-18，沿用 PJ2 在 Food-101 六类子集和 Imagenette 上的样本划分。
+PJ2 使用 HSV 直方图和 SIFT 词袋进行分类。PJ3 使用 ResNet-18 进行端到端分类，沿用 PJ2 在 Food-101 六类子集和 Imagenette 上的样本划分。
 
 | 位置 | 用途 |
 | --- | --- |
-| `data/` | 共用的课程数据压缩包、解压后的图像与数据清单 |
+| `data/` | 共用的实验数据压缩包、解压后的图像与数据清单 |
 | `src/data.py`、`src/evaluate.py` | 共用的数据准备、样本划分和分类指标计算 |
 | `src/pj2/` | 手工特征、分类器、命令行入口与结果校验 |
-| `src/pj3/` | ResNet-18 实验代码的预留位置 |
-| `results/pj2/` | PJ2 基线归档，含模型、逐图预测、指标和划分清单 |
-| `outputs/pj2/`、`cache/pj2/` | 运行 PJ2 时生成的输出与特征缓存 |
+| `src/pj3/` | ResNet-18 数据加载、训练、评估与特征导出 |
+| `results/pj2/` | PJ2 基线任务，含模型、逐图预测、指标和划分清单 |
 
 ## 运行 PJ2
 
@@ -17,17 +16,24 @@ PJ2 使用 HSV 直方图和 SIFT 词袋进行分类。PJ3 预留给 ResNet-18，
 
 ```sh
 python main.py prepare
-python main.py run --profile smoke --stage all
-python verify_outputs.py --profile smoke
+python main.py run --profile full --stage all
 python -m unittest discover -s tests -v
 ```
 
-## 接入 PJ3
+## 运行 PJ3
 
-训练 ResNet 时，按清单中的 `image_id` 在 `data/` 下定位图片，沿用 `label` 类别编号。使用 `dev_split=fit` 训练、`val` 选参，`test` 用于最终评估。基线最终训练使用了 `fit` 和 `val` 的并集。PJ3 的训练输出和归档分别写入 `outputs/pj3/`、`results/pj3/`。
+PJ3使用深度学习网络进行图像分类，实验环境最好选用带 GPU 的算力服务器。在服务器仓库根目录执行。以下以 Food-101 六类子集为例，完整参数、Imagenette 命令与复测步骤见 [PJ3 实验说明](docs/PJ3.md)。
 
-- [Food-101 样本划分](results/pj2/full/original_outputs/full/food/bb2809800987/split_manifest.csv)
-- [Imagenette 样本划分](results/pj2/full/original_outputs/full/imagenette/3d87e7f9da49/split_manifest.csv)
-- [PJ2 测试集 Accuracy 与 Macro-F1](results/pj2/full/20261126T075826078890Z/test_metrics.csv)
+```sh
+python main.py prepare
+python -m src.pj3 train --dataset food --refit --output outputs/pj3/food/train
+python -m src.pj3 evaluate --checkpoint outputs/pj3/food/train/final.pt --output outputs/pj3/food/test
+```
 
-按 `image_id` 对齐预测即可比较两项实验对同一张图片的分类结果。PJ2 归档标签为 `pj2-baseline`。
+## 对比 PJ2 和 PJ3 的实验结果
+
+PJ2 的完整实验结果保存至 `results/pj2`，PJ3 完整的实验结果保存至 `results/pj3`, 运行以下命令对比二者结果
+
+```sh
+python -m src.pj3.compare --output outputs/pj2-pj3-comparison-retest
+```

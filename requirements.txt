@@ -16,3 +16,5 @@ scipy==1.17.1
 threadpoolctl==3.6.0
 tqdm==4.67.1
 tzdata==2026.6
+torch==2.11.0+cu130
+torchvision==0.26.0+cu130

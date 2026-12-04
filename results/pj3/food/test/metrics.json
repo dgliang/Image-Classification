@@ -1,0 +1,22 @@
+{
+  "accuracy": 0.946,
+  "macro_f1": 0.9461969259329814,
+  "sample_count": 1500,
+  "dataset": "food",
+  "classes": [
+    "sushi",
+    "tacos",
+    "takoyaki",
+    "tiramisu",
+    "tuna_tartare",
+    "waffles"
+  ],
+  "manifest_sha256": "9241f9c179df250346be50894d3938dc63fda6c5928cb178ba56e2225ca353cf",
+  "limit_per_class": 0,
+  "seed": 42,
+  "weights": "imagenet",
+  "lr": 0.0001,
+  "batch_size": 32,
+  "epoch": 20,
+  "trained_on": "fit+val"
+}
