@@ -15,8 +15,7 @@ BASELINES = {"food": "bb2809800987", "imagenette": "3d87e7f9da49"}
 
 
 def read_split(dataset, limit):
-    manifest = (ROOT / "results/pj2/full/original_outputs/full" / dataset
-                / BASELINES[dataset] / "split_manifest.csv")
+    manifest = ROOT / "results/pj2" / dataset / "split_manifest.csv"
     groups = {"fit": [], "val": [], "test": []}
     labels = {}
     counts = Counter()
